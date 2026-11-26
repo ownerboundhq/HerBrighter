@@ -20,3 +20,6 @@ Install Xcode and XcodeGen on macOS. Run `cd apple && xcodegen generate && open 
 Run `node --check docs/app.js`. Use docs/ as the static host root. Native builds, clinical content validation, accessibility audit, backend, payments, and store approval remain release blockers.
 
 This is an early functional prototype, not a diagnostic tool or a live production service.
+
+## Product update: Brighter 90, appointment starter, and longitudinal history
+The demo includes a flexible 90-active-day journey, appointment preparation form and report, 28-day descriptive comparisons, public-link sharing and an explicitly fictional example dataset. Data is still session-only. These features are hypotheses for retention and acquisition, not proof of demand, defensibility or clinical effectiveness.
