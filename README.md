@@ -23,3 +23,6 @@ This is an early functional prototype, not a diagnostic tool or a live productio
 
 ## Product update: Brighter 90, appointment starter, and longitudinal history
 The demo includes a flexible 90-active-day journey, appointment preparation form and report, 28-day descriptive comparisons, public-link sharing and an explicitly fictional example dataset. Data is still session-only. These features are hypotheses for retention and acquisition, not proof of demand, defensibility or clinical effectiveness.
+
+## HerBrighter Care
+The care hub now links a self-described life stage and health history, structured daily symptom and functional impact observations (including explicit not assessed vs none), patient-reported treatment observations, agreed follow-up and a printable clinician summary. All are fictional-data session prototypes. No validated clinical score, treatment recommendation, clinician portal, diagnosis, or electronic medical record integration is provided.
